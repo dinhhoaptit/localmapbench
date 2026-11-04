@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Example of train-only 1-SE largest-$k$ selection (`examples/select_k_demo.py`).
+- Public repository URL in `CITATION.cff`.
 
 ## 0.2.0 — 2026-09-24
 
